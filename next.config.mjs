@@ -8,6 +8,7 @@ const nextConfig = {
   partialPrefetching: true,
   reactCompiler: true,
   turbopack: {
+    root: process.cwd(),
     rules: {
       "*.css": {
         loaders: ["@tailwindcss/turbopack"],
