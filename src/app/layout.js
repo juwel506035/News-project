@@ -1,3 +1,6 @@
+
+import dns from "node:dns";
+dns.setServers(['8.8.8.8','8.8.4.4']);
 import "./globals.css";
 import { Poppins } from "next/font/google";
 import { montserrat } from "@/fonts";

@@ -1,3 +1,5 @@
+
+
 import { Suspense } from "react";
 import LeftsitBar from "@/componets/HomePage/LeftsitBar";
 import MiddleSection from "@/componets/HomePage/MiddleSection";
